@@ -1,0 +1,22 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+.env.local
+.env.*.local
+
+# Production build outputs
+frontend/dist/
+dist/
+
+# Local databases
+*.sqlite
+backend/database.sqlite
+
+# System files
+.DS_Store
+Thumbs.db
